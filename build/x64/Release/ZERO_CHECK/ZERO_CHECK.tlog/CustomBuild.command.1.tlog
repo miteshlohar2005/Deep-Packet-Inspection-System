@@ -1,0 +1,10 @@
+^C:\USERS\LOHAR\DESKTOP\DEEP PACKET INSPECTION SYSTEM\BUILD\CMAKEFILES\C7786EDE81C91A53DB80B5A57C1A3518\GENERATE.STAMP.RULE
+setlocal
+C:\Users\lohar\AppData\Local\Programs\Python\Python313\Lib\site-packages\cmake\data\bin\cmake.exe "-SC:/Users/lohar/Desktop/Deep Packet Inspection System" "-BC:/Users/lohar/Desktop/Deep Packet Inspection System/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/lohar/Desktop/Deep Packet Inspection System/build/PacketAnalyzer.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

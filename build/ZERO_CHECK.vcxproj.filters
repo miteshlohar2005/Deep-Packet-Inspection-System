@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\lohar\Desktop\Deep Packet Inspection System\build\CMakeFiles\c7786ede81c91a53db80b5a57c1a3518\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{AB44BC97-2D3B-3128-A882-70D416BC47DA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

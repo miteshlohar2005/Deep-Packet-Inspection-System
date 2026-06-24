@@ -2,6 +2,9 @@
 // Architecture: Reader -> LB threads -> FP threads -> Output
 
 #include <iostream>
+#ifdef _WIN32
+#include <windows.h>
+#endif
 #include <fstream>
 #include <thread>
 #include <atomic>
@@ -607,6 +610,9 @@ Example:
 }
 
 int main(int argc, char* argv[]) {
+#ifdef _WIN32
+    SetConsoleOutputCP(CP_UTF8);
+#endif
     if (argc < 3) {
         printUsage(argv[0]);
         return 1;
